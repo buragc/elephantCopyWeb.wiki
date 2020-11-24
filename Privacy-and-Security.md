@@ -1,5 +1,3 @@
-# Privacy and Security
-
 ## How do I trust my password with you?
 ElephantCopy does not copy your passwords. Most password managers (1Password etc.) do not use the general clipboard. Instead, they export to a special clipboard. ElephantCopy **only** reads from the **general** clipboard. As long as your password manager respects this convention, ElephantCopy will not get access to your passwords. Unless you manually copy something to the clipboard.
 
