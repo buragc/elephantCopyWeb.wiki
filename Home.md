@@ -11,11 +11,11 @@ Elephants have amazing memories! They are also cute.
 If you are using one of the more prevalent password managers such as 1Password, LastPass, etc., they **do not** paste your password to the general clipboard, the clipboard they use has a special "sensitive" designation. As such, ElephantCopy **does not** copy any data that is on these special clipboards. 
 
 # Data Collection
-ElephantCopy does not collect any data on you. 
+It's simple. ElephantCopy does not collect any data on you, what you store, or your usage of the app.  
 
 # Data Storage
-ElephantCopy internally uses a SQLite database, where data is stored in non-encrypted form. 
+ElephantCopy internally uses a SQLite database, where data is stored in non-encrypted form. Data is **only** on your computer. It is **never** copied to any other server or the cloud. 
 
 # Terms of Use
-Please refer to 
+Please refer to [Terms of Service](https://github.com/buragc/elephantCopyWeb/wiki/Terms-of-Service)
 
